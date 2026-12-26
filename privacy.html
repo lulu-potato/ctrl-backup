@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — ctrl-backup</title>
+  <meta name="description" content="Privacy Policy for ctrl-backup, a private personal-use home server backup application using rclone and Google Drive.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          <path d="M12 15v2"></path>
+        </svg>
+        <span>ctrl-backup</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="site-nav__link" href="index.html">Overview</a>
+        <a class="site-nav__link" href="privacy.html" aria-current="page">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container">
+      <section class="page-intro">
+        <h1 class="page-intro__title">Privacy Policy</h1>
+        <p class="page-intro__lead">
+          This Privacy Policy explains how ctrl-backup accesses, handles, and protects Google Drive data, as well as the privacy practices of this public informational website.
+        </p>
+        <p class="page-intro__meta">Effective date: 26 December 2026</p>
+      </section>
+
+      <nav class="policy-nav" aria-label="Policy sections">
+        <p class="policy-nav__title">Contents</p>
+        <ol class="policy-nav__list">
+          <li><a href="#personal-use">Personal use only</a></li>
+          <li><a href="#google-drive-access">Google Drive access and OAuth scope</a></li>
+          <li><a href="#local-encryption">Local encryption before upload</a></li>
+          <li><a href="#credential-storage">OAuth credential storage</a></li>
+          <li><a href="#data-use-and-sharing">Data use and third-party sharing</a></li>
+          <li><a href="#data-retention">Data retention</a></li>
+          <li><a href="#revocation-and-deletion">Revoking access and deleting backups</a></li>
+          <li><a href="#website-privacy">Public website privacy</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+
+      <section id="personal-use" class="policy-section">
+        <h2 class="policy-section__title">1. Personal use only</h2>
+        <p>
+          ctrl-backup is a private application intended exclusively for personal use by its owner. It is used solely to transfer encrypted home server backups via <code>rclone</code> to the owner's own Google Drive account.
+        </p>
+        <p>
+          The application is not a commercial product or public service, does not provide user registration, and does not request or process Google account data belonging to other people.
+        </p>
+      </section>
+
+      <section id="google-drive-access" class="policy-section">
+        <h2 class="policy-section__title">2. Google Drive access and OAuth scope</h2>
+        <p>
+          ctrl-backup requests only the <code>drive.file</code> Google OAuth scope (<code>https://www.googleapis.com/auth/drive.file</code>).
+        </p>
+        <p>
+          This scope limits access strictly to files and folders created or explicitly opened by ctrl-backup in the owner's Google Drive account. The application does not request broad read or write access to unrelated files stored in Google Drive.
+        </p>
+      </section>
+
+      <section id="local-encryption" class="policy-section">
+        <h2 class="policy-section__title">3. Local encryption before upload</h2>
+        <p>
+          All backup file contents and filenames are encrypted locally on the owner's home server before being uploaded to Google Drive. Plaintext backup contents and original filenames are not transmitted to Google Drive by ctrl-backup.
+        </p>
+      </section>
+
+      <section id="credential-storage" class="policy-section">
+        <h2 class="policy-section__title">4. OAuth credential storage</h2>
+        <p>
+          OAuth credentials and authorisation tokens required for <code>rclone</code> to upload backups are stored exclusively on the owner's private server. Credentials are never embedded in this public website or distributed to external parties.
+        </p>
+      </section>
+
+      <section id="data-use-and-sharing" class="policy-section">
+        <h2 class="policy-section__title">5. Data use and third-party sharing</h2>
+        <p>
+          Google Drive data accessed through ctrl-backup is used exclusively to upload, manage, and verify the owner's encrypted backups.
+        </p>
+        <ul class="policy-list">
+          <li>Google Drive data is never sold.</li>
+          <li>Google Drive data is never shared with or transferred to unrelated third parties.</li>
+          <li>Google Drive data is never used for advertising, marketing, or profiling.</li>
+        </ul>
+      </section>
+
+      <section id="data-retention" class="policy-section">
+        <h2 class="policy-section__title">6. Data retention</h2>
+        <p>
+          Encrypted backups uploaded by ctrl-backup are retained in the owner's Google Drive account solely for disaster recovery and personal data resilience, and remain stored only for as long as the owner chooses to keep them.
+        </p>
+      </section>
+
+      <section id="revocation-and-deletion" class="policy-section">
+        <h2 class="policy-section__title">7. Revoking access and deleting backups</h2>
+        <p>
+          The owner retains full control over both Google account authorisation and stored backup files at all times:
+        </p>
+        <ul class="policy-list">
+          <li>Google account access for ctrl-backup can be revoked at any time from the owner's Google Account security settings under third-party app connections.</li>
+          <li>Stored encrypted backups can be deleted directly from Google Drive or removed via <code>rclone</code> at any time.</li>
+        </ul>
+      </section>
+
+      <section id="website-privacy" class="policy-section">
+        <h2 class="policy-section__title">8. Public website privacy</h2>
+        <p>
+          This public website exists solely to provide informational and privacy documentation for ctrl-backup. It consists entirely of static HTML and CSS files and does not collect personal information, set cookies, execute JavaScript, load external resources, or use analytics or tracking technologies.
+        </p>
+      </section>
+
+      <section id="contact" class="policy-section">
+        <h2 class="policy-section__title">9. Contact</h2>
+        <p>
+          Questions about ctrl-backup or this Privacy Policy can be submitted through the associated GitHub repository's Issues page:
+        </p>
+        <p>
+          <a href="https://github.com/lulu-potato/ctrl-backup/issues" rel="noopener noreferrer"><code>https://github.com/lulu-potato/ctrl-backup/issues</code></a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__note">ctrl-backup is a private personal-use backup application.</p>
+      <div class="site-footer__links">
+        <a class="site-footer__link" href="index.html">Overview</a>
+        <a class="site-footer__link" href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
